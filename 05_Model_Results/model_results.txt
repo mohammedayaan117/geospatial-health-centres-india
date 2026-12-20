@@ -1,0 +1,12 @@
+Geocoded Public Health Centres of India - model results
+Input records: 200,438
+Exact duplicates removed: 9
+Rows removed by geographic/location filters: 610
+Retained records: 199,819
+State-district groups: 701
+K=3 silhouette score: 0.3883
+Highest tested silhouette: K=2, score=0.6906
+K=3 cluster counts:
+  Moderate Rural: 491
+  Referral-Deficient Rural Districts: 188
+  Urban Hubs: 22
